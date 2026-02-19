@@ -1,0 +1,13 @@
+
+{
+  "table_name": "transactions",
+  "partition_columns": ["date"],
+  "columns": [
+    {"name": "transaction_id", "type": "string", "description": "Unique UUID for the transaction"},
+    {"name": "amount", "type": "double", "description": "Transaction amount in USD"},
+    {"name": "timestamp", "type": "timestamp", "description": "ISO-8601 creation time"},
+    {"name": "user_id", "type": "string", "description": "Hashed user identification"},
+    {"name": "status", "type": "string", "description": "PENDING | COMPLETED | FAILED"},
+    {"name": "anomaly_score", "type": "double", "description": "LSTM derived probability of anomaly"}
+  ]
+}

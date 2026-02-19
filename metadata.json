@@ -1,0 +1,5 @@
+{
+  "name": "FinPulse AI - Cloud-Native Predictive Analytics Pipeline",
+  "description": "A high-performance dashboard demonstrating a real-time financial data pipeline with anomaly detection, predictive maintenance, and explainable AI insights powered by Gemini 3 Flash.",
+  "requestFramePermissions": []
+}

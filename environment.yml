@@ -1,0 +1,17 @@
+
+name: fin-pulse-pipeline
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.9
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pandas
+  - scikit-learn
+  - pip:
+    - pyspark
+    - delta-spark
+    - azure-ai-ml
+    - confluent-kafka

@@ -1,0 +1,12 @@
+
+pyspark>=3.3.0
+delta-spark>=2.1.0
+torch>=1.13.0
+scikit-learn>=1.1.0
+pandas>=1.5.0
+numpy>=1.23.0
+azure-ai-ml>=1.0.0
+azure-storage-blob>=12.14.0
+apache-airflow>=2.4.0
+confluent-kafka>=1.9.0
+scipy>=1.9.0
